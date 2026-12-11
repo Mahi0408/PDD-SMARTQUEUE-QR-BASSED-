@@ -1,0 +1,19 @@
+{
+  "name": "smartqueue-appium-mobile-tests",
+  "version": "1.0.0",
+  "description": "End-to-End Appium 2 + WebdriverIO and Node.js Mobile Verification suite for SmartQueue Mobile App (Android & iOS) with Excel Analysis Reporting",
+  "main": "run-mobile-e2e.js",
+  "scripts": {
+    "test": "node run-mobile-e2e.js --verify",
+    "test:verify": "node run-mobile-e2e.js --verify",
+    "test:android": "node run-mobile-e2e.js --platform=android",
+    "test:ios": "node run-mobile-e2e.js --platform=ios",
+    "test:dry": "node run-mobile-e2e.js --dry-run",
+    "appium": "npx appium"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "webdriverio": "^9.4.0"
+  }
+}

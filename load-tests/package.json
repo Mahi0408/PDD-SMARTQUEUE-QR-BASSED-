@@ -1,0 +1,16 @@
+{
+  "name": "smartqueue-baseline-load-tests",
+  "version": "1.0.0",
+  "description": "300-Virtual-User 1-Minute Baseline Load Testing Suite for SmartQueue with RPS, Latency Percentiles, k6 script, and Excel Analysis Reporting",
+  "main": "run-load-test.js",
+  "scripts": {
+    "test": "node run-load-test.js --vus=300 --duration=60",
+    "test:local": "node run-load-test.js --local --vus=300 --duration=60",
+    "test:quick": "node run-load-test.js --local --vus=300 --duration=10",
+    "test:public": "node run-load-test.js --public-only --vus=300 --duration=60"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0"
+  }
+}

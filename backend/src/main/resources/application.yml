@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: SmartQueue
+
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:maheshrt0516@gmail.com}
+    password: ${MAIL_PASSWORD:dxbjwpuxmdkvpbxh}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb+srv://maheshrt0516_db_user:QKkoYpxfhVhMuSss@smartqueue.lqvzddy.mongodb.net/smartqueue_db?retryWrites=true&w=majority&appName=SmartQueue}
+      auto-index-creation: true
+
+server:
+  port: 8080
+
+jwt:
+  secret: ${JWT_SECRET:SmartQueueSuperSecretKey2026SmartQueueJWTSecretKey123456}
+  expiration: 86400000
+  refresh-expiration: 604800000
+
+logging:
+  level:
+    org.springframework.security: INFO

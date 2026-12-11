@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.smartqueue.controller.ControllerValidationAndSecurityMvcTest
+-------------------------------------------------------------------------------
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.280 s -- in com.smartqueue.controller.ControllerValidationAndSecurityMvcTest

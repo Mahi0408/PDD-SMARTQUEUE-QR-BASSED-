@@ -1,0 +1,370 @@
+2026-12-08 15:22:45,274 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2026-12-08 15:22:45,341 INFO o.s.b.StartupInfoLogger [main] Starting BackendApplication using Java 23.0.1 with PID 30816 (D:\Work Space\pdd\Smartqueue\backend\target\classes started by ramul in D:\Work Space\pdd\Smartqueue\backend)
+2026-12-08 15:22:45,342 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-12-08 15:22:45,344 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2026-12-08 15:22:46,605 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2026-12-08 15:22:46,727 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 116 ms. Found 13 MongoDB repository interfaces.
+2026-12-08 15:22:47,353 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8080 (http)
+2026-12-08 15:22:47,390 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-08 15:22:47,394 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2026-12-08 15:22:47,395 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-12-08 15:22:47,503 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2026-12-08 15:22:47,505 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 2075 ms
+2026-12-08 15:22:48,021 INFO c.m.i.d.l.SLF4JLogger [main] MongoClient with metadata {"application": {"name": "SmartQueue"}, "driver": {"name": "mongo-java-driver|sync|spring-boot", "version": "4.11.2"}, "os": {"type": "Windows", "name": "Windows 11", "architecture": "amd64", "version": "10.0"}, "platform": "Java/Oracle Corporation/23.0.1+11-39"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=majority, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=MongoCredential{mechanism=null, userName='maheshrt0516_db_user', source='admin', password=<hidden>, mechanismProperties=<hidden>}, transportSettings=null, streamFactoryFactory=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@72c9ebfa, com.mongodb.Jep395RecordCodecProvider@686cf8ad, com.mongodb.KotlinCodecProvider@747f6c5a]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[127.0.0.1:27017], srvHost=smartqueue.lqvzddy.mongodb.net, srvServiceName=mongodb, mode=MULTIPLE, requiredClusterType=REPLICA_SET, requiredReplicaSetName='atlas-4iajcn-shard-0', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=true, invalidHostNameAllowed=false, context=null}, applicationName='SmartQueue', compressorList=[], uuidRepresentation=JAVA_LEGACY, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null}
+2026-12-08 15:22:48,096 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b17d36fbc63cf4499414365', description='SmartQueue'}-srv-smartqueue.lqvzddy.mongodb.net] Adding discovered server ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017 to client view of cluster
+2026-12-08 15:22:48,154 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b17d36fbc63cf4499414365', description='SmartQueue'}-srv-smartqueue.lqvzddy.mongodb.net] Adding discovered server ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017 to client view of cluster
+2026-12-08 15:22:48,179 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b17d36fbc63cf4499414365', description='SmartQueue'}-srv-smartqueue.lqvzddy.mongodb.net] Adding discovered server ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017 to client view of cluster
+2026-12-08 15:22:48,650 INFO c.m.i.d.l.SLF4JLogger [main] No server chosen by WritableServerSelector from cluster description ClusterDescription{type=REPLICA_SET, connectionMode=MULTIPLE, serverDescriptions=[ServerDescription{address=ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017, type=UNKNOWN, state=CONNECTING}, ServerDescription{address=ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, type=UNKNOWN, state=CONNECTING}, ServerDescription{address=ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, type=UNKNOWN, state=CONNECTING}]}. Waiting for 30000 ms before timing out
+2026-12-08 15:22:49,124 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b17d36fbc63cf4499414365', description='SmartQueue'}-ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017] Monitor thread successfully connected to server with description ServerDescription{address=ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017, type=REPLICA_SET_SECONDARY, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=469325900, setName='atlas-4iajcn-shard-0', canonicalAddress=ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017, hosts=[ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017], passives=[], arbiters=[], primary='ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017', tagSet=TagSet{[Tag{name='availabilityZone', value='aps1-az2'}, Tag{name='cacheState', value='READY'}, Tag{name='diskState', value='READY'}, Tag{name='nodeType', value='ELECTABLE'}, Tag{name='provider', value='AWS'}, Tag{name='region', value='AP_SOUTH_1'}, Tag{name='workloadType', value='OPERATIONAL'}]}, electionId=null, setVersion=149, topologyVersion=TopologyVersion{processId=6b16f4c00c5bb8194aad2ee7, counter=3}, lastWriteDate=Tue Dec 08 15:22:49 IST 2026, lastUpdateTimeNanos=108280866417100}
+2026-12-08 15:22:49,124 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b17d36fbc63cf4499414365', description='SmartQueue'}-ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017] Monitor thread successfully connected to server with description ServerDescription{address=ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, type=REPLICA_SET_PRIMARY, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=472200000, setName='atlas-4iajcn-shard-0', canonicalAddress=ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, hosts=[ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017], passives=[], arbiters=[], primary='ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017', tagSet=TagSet{[Tag{name='availabilityZone', value='aps1-az3'}, Tag{name='cacheState', value='READY'}, Tag{name='diskState', value='READY'}, Tag{name='nodeType', value='ELECTABLE'}, Tag{name='provider', value='AWS'}, Tag{name='region', value='AP_SOUTH_1'}, Tag{name='workloadType', value='OPERATIONAL'}]}, electionId=7fffffff00000000000000b4, setVersion=149, topologyVersion=TopologyVersion{processId=6b16f46c6557da2e2f95ac69, counter=6}, lastWriteDate=Tue Dec 08 15:22:49 IST 2026, lastUpdateTimeNanos=108280869293000}
+2026-12-08 15:22:49,124 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b17d36fbc63cf4499414365', description='SmartQueue'}-ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017] Monitor thread successfully connected to server with description ServerDescription{address=ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, type=REPLICA_SET_SECONDARY, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=462217600, setName='atlas-4iajcn-shard-0', canonicalAddress=ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, hosts=[ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017], passives=[], arbiters=[], primary='ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017', tagSet=TagSet{[Tag{name='availabilityZone', value='aps1-az1'}, Tag{name='cacheState', value='READY'}, Tag{name='diskState', value='READY'}, Tag{name='nodeType', value='ELECTABLE'}, Tag{name='provider', value='AWS'}, Tag{name='region', value='AP_SOUTH_1'}, Tag{name='workloadType', value='OPERATIONAL'}]}, electionId=null, setVersion=149, topologyVersion=TopologyVersion{processId=6b16f418cd553479b44c0ad8, counter=4}, lastWriteDate=Tue Dec 08 15:22:49 IST 2026, lastUpdateTimeNanos=108280864909000}
+2026-12-08 15:22:49,190 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b17d36fbc63cf4499414365', description='SmartQueue'}-ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017] Discovered replica set primary ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017 with max election id 7fffffff00000000000000b4 and max set version 149
+2026-12-08 15:22:50,344 DEBUG o.s.w.f.GenericFilterBean [main] Filter 'jwtAuthFilter' configured for use
+2026-12-08 15:22:50,479 INFO c.s.c.MailConfig [main] JavaMailSender configured using keys from api_keys/keys.txt
+2026-12-08 15:22:51,588 INFO o.s.s.w.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3149409c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1c421b0f, org.springframework.security.web.context.SecurityContextHolderFilter@3d02ff64, org.springframework.security.web.header.HeaderWriterFilter@1f19d423, org.springframework.web.filter.CorsFilter@4ce18cec, org.springframework.security.web.authentication.logout.LogoutFilter@780c0, com.smartqueue.security.JwtAuthFilter@12448de1, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7977f046, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6ec98ccc, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2a9f8d47, org.springframework.security.web.session.SessionManagementFilter@415262a0, org.springframework.security.web.access.ExceptionTranslationFilter@41f23499, org.springframework.security.web.access.intercept.AuthorizationFilter@6a38e3d1]
+2026-12-08 15:22:51,956 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2026-12-08 15:22:51,998 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8080 (http) with context path ''
+2026-12-08 15:22:52,000 INFO o.s.c.l.CompositeLog [main] Starting...
+2026-12-08 15:22:52,005 INFO o.s.c.l.CompositeLog [main] BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@2553dcc0]]
+2026-12-08 15:22:52,006 INFO o.s.c.l.CompositeLog [main] Started.
+2026-12-08 15:22:52,028 INFO o.s.b.StartupInfoLogger [main] Started BackendApplication in 7.507 seconds (process running for 8.146)
+2026-12-08 15:22:52,031 INFO c.s.j.DashboardScheduledTasks [MessageBroker-1] Running scheduled cleanup for Queue History...
+2026-12-08 15:22:52,613 INFO c.s.j.DashboardScheduledTasks [MessageBroker-1] Queue History cleanup completed.
+2026-12-08 15:23:51,973 INFO o.s.w.s.c.WebSocketMessageBrokerStats [MessageBroker-2] WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 5, active threads = 1, queued tasks = 3, completed tasks = 1]
+2026-12-08 15:26:06,248 INFO o.a.j.l.DirectJDKLog [http-nio-8080-exec-1] A cookie header was received [g_state={"i_l":0,"i_ll":1782035940541,"i_b":"s78XRbZizpIWocohidrVQ/XIQ6ZYtL0H/I3AFtu+fLA","i_e":{"enable_itp_optimization":24},"i_et":1782035940541};] that contained an invalid cookie. That cookie will be ignored.
+ Note: further occurrences of this error will be logged at DEBUG level.
+2026-12-08 15:26:06,348 INFO o.a.j.l.DirectJDKLog [http-nio-8080-exec-1] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08 15:26:06,352 INFO o.s.w.s.FrameworkServlet [http-nio-8080-exec-1] Initializing Servlet 'dispatcherServlet'
+2026-12-08 15:26:06,418 INFO o.s.w.s.FrameworkServlet [http-nio-8080-exec-1] Completed initialization in 65 ms
+2026-12-08 15:26:06,621 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Securing POST /api/v1/auth/customer/login
+2026-12-08 15:26:06,750 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-1] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:06,758 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Secured POST /api/v1/auth/customer/login
+2026-12-08 15:26:08,241 DEBUG o.s.s.a.d.AbstractUserDetailsAuthenticationProvider [http-nio-8080-exec-1] Authenticated user
+2026-12-08 15:26:08,920 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Securing GET /api/v1/dashboard/customer/6a79a57fe9006846ecca5516/tokens
+2026-12-08 15:26:08,925 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Securing GET /api/v1/dashboard/customer/nearby-businesses
+2026-12-08 15:26:08,926 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:08,927 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Secured GET /api/v1/dashboard/customer/nearby-businesses
+2026-12-08 15:26:08,932 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Securing GET /api/v1/customer/profile/6a79a57fe9006846ecca5516
+2026-12-08 15:26:08,936 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Securing GET /ws/info?t=1796723768912
+2026-12-08 15:26:08,939 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:08,942 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Secured GET /ws/info?t=1796723768912
+2026-12-08 15:26:09,016 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Securing GET /ws/569/drrllqvp/websocket
+2026-12-08 15:26:09,040 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:09,043 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Secured GET /ws/569/drrllqvp/websocket
+2026-12-08 15:26:09,837 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Securing POST /ws/569/bzazfbpa/xhr_streaming?t=1796723769780
+2026-12-08 15:26:09,940 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-6] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:09,977 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Secured POST /ws/569/bzazfbpa/xhr_streaming?t=1796723769780
+2026-12-08 15:26:09,972 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Secured GET /api/v1/dashboard/customer/6a79a57fe9006846ecca5516/tokens
+2026-12-08 15:26:09,985 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Secured GET /api/v1/customer/profile/6a79a57fe9006846ecca5516
+2026-12-08 15:26:10,182 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Securing GET /api/v1/dashboard/customer/nearby-businesses
+2026-12-08 15:26:10,201 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-9] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:10,189 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-4] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.CustomerProfileController.getProfile(java.lang.String,org.springframework.security.core.Authentication); target is of class [com.smartqueue.controller.CustomerProfileController]
+2026-12-08 15:26:10,242 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Secured GET /api/v1/dashboard/customer/nearby-businesses
+2026-12-08 15:26:10,359 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Securing POST /ws/569/bzazfbpa/xhr_send?t=1796723770299
+2026-12-08 15:26:10,398 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-4] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.CustomerProfileController.getProfile(java.lang.String,org.springframework.security.core.Authentication); target is of class [com.smartqueue.controller.CustomerProfileController]
+2026-12-08 15:26:10,462 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-8] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:10,467 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Secured POST /ws/569/bzazfbpa/xhr_send?t=1796723770299
+2026-12-08 15:26:11,438 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Securing POST /ws/569/bzazfbpa/xhr_send?t=1796723771255
+2026-12-08 15:26:11,457 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Securing GET /api/v1/dashboard/customer/6a79a57fe9006846ecca5516/tokens
+2026-12-08 15:26:11,500 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-10] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:11,508 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Secured POST /ws/569/bzazfbpa/xhr_send?t=1796723771255
+2026-12-08 15:26:11,572 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Secured GET /api/v1/dashboard/customer/6a79a57fe9006846ecca5516/tokens
+2026-12-08 15:26:27,536 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Securing POST /ws/569/bzazfbpa/xhr_send?t=1796723787521
+2026-12-08 15:26:27,539 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-5] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:27,540 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Secured POST /ws/569/bzazfbpa/xhr_send?t=1796723787521
+2026-12-08 15:26:33,268 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Securing POST /api/v1/auth/owner/login
+2026-12-08 15:26:33,448 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-3] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:33,505 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Secured POST /api/v1/auth/owner/login
+2026-12-08 15:26:34,587 DEBUG o.s.s.a.d.AbstractUserDetailsAuthenticationProvider [http-nio-8080-exec-3] Authenticated user
+2026-12-08 15:26:34,937 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Securing GET /api/v1/owner/business
+2026-12-08 15:26:34,941 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Securing GET /api/v1/owner/profile/6a79a629e9006846ecca5517
+2026-12-08 15:26:35,033 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Secured GET /api/v1/owner/profile/6a79a629e9006846ecca5517
+2026-12-08 15:26:35,092 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Secured GET /api/v1/owner/business
+2026-12-08 15:26:35,117 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-9] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:26:35,143 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-9] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:26:35,283 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:35,279 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Securing GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:26:35,392 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Secured GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:26:35,386 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:35,448 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-7] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:26:36,295 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:26:36,433 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:26:41,260 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:41,335 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:41,338 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-10] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:26:42,018 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:26:42,153 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:26:46,951 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:47,124 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:47,133 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-1] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:26:47,687 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:26:47,756 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:26:50,816 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Securing GET /api/v1/owner/business
+2026-12-08 15:26:50,823 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Securing GET /api/v1/owner/business
+2026-12-08 15:26:52,476 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:52,579 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:52,583 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-9] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:26:53,270 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:26:53,403 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:26:55,836 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Securing POST /api/v1/auth/owner/login
+2026-12-08 15:26:55,839 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-7] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:26:55,841 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Secured POST /api/v1/auth/owner/login
+2026-12-08 15:26:57,801 DEBUG o.s.s.a.d.AbstractUserDetailsAuthenticationProvider [http-nio-8080-exec-7] Authenticated user
+2026-12-08 15:26:58,323 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:58,401 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Securing GET /api/v1/owner/business
+2026-12-08 15:26:58,418 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Securing GET /api/v1/owner/business
+2026-12-08 15:26:58,423 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:58,436 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-2] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:26:58,498 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Secured GET /api/v1/owner/business
+2026-12-08 15:26:58,502 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-10] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:26:58,504 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-10] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:26:58,523 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Secured GET /api/v1/owner/business
+2026-12-08 15:26:58,530 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-4] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:26:58,535 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-4] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:26:58,739 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:58,770 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Securing GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:26:58,839 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:58,865 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Securing GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:26:58,919 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Secured GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:26:59,054 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:59,072 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:26:59,289 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:26:59,415 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-1] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:26:59,572 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-3] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:26:59,669 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Secured GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:27:00,319 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:00,748 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:01,386 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:03,706 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:03,783 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:03,795 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-7] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:27:06,014 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Securing GET /api/v1/owner/business
+2026-12-08 15:27:06,016 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:06,017 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:06,216 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:06,232 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:06,250 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Secured GET /api/v1/owner/business
+2026-12-08 15:27:06,272 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-10] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:27:06,286 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-10] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:27:06,601 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Securing GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:27:06,601 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:06,683 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Secured GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:27:06,684 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:06,688 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-1] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:27:09,129 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:09,268 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:09,276 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-3] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:27:10,879 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Securing GET /api/v1/owner/business
+2026-12-08 15:27:10,879 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:10,948 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Secured GET /api/v1/owner/business
+2026-12-08 15:27:10,950 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-9] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:27:10,952 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:10,954 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-9] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:27:11,198 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Securing GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:27:11,198 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:11,288 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Secured GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:27:11,300 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:11,304 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-8] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:27:12,199 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:12,367 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:14,572 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:14,662 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:14,664 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-4] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:27:17,615 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Securing POST /ws/569/bzazfbpa/xhr_streaming?t=1796723769780
+2026-12-08 15:27:17,616 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Secured POST /ws/569/bzazfbpa/xhr_streaming?t=1796723769780
+2026-12-08 15:27:17,637 WARN o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver [http-nio-8080-exec-2] Failure in @ExceptionHandler com.smartqueue.controller.GlobalExceptionHandler#handleRuntimeException(RuntimeException)
+org.springframework.http.converter.HttpMessageNotWritableException: No converter for [class java.util.HashMap] with preset Content-Type 'application/javascript;charset=UTF-8'
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:319)
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:245)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:78)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:136)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:432)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:74)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:175)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1357)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1160)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:91)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101)
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:230)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
+	at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:653)
+	at org.apache.catalina.core.ApplicationDispatcher.doInclude(ApplicationDispatcher.java:531)
+	at org.apache.catalina.core.ApplicationDispatcher.include(ApplicationDispatcher.java:474)
+	at org.apache.catalina.core.StandardHostValve.custom(StandardHostValve.java:343)
+	at org.apache.catalina.core.StandardHostValve.status(StandardHostValve.java:222)
+	at org.apache.catalina.core.StandardHostValve.throwable(StandardHostValve.java:308)
+	at org.apache.catalina.core.AsyncContextImpl.setErrorState(AsyncContextImpl.java:432)
+	at org.apache.catalina.connector.CoyoteAdapter.asyncDispatch(CoyoteAdapter.java:155)
+	at org.apache.coyote.AbstractProcessor.dispatch(AbstractProcessor.java:243)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:57)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-12-08 15:27:17,650 WARN o.s.w.s.m.s.DefaultHandlerExceptionResolver [http-nio-8080-exec-2] Ignoring exception, response committed already: org.springframework.http.converter.HttpMessageNotWritableException: No converter for [class java.util.LinkedHashMap] with preset Content-Type 'application/javascript;charset=UTF-8'
+2026-12-08 15:27:17,652 WARN o.s.w.s.h.AbstractHandlerExceptionResolver [http-nio-8080-exec-2] Resolved [org.springframework.http.converter.HttpMessageNotWritableException: No converter for [class java.util.LinkedHashMap] with preset Content-Type 'application/javascript;charset=UTF-8']
+2026-12-08 15:27:17,653 DEBUG o.s.s.w.a.AnonymousAuthenticationFilter [http-nio-8080-exec-2] Set SecurityContextHolder to anonymous SecurityContext
+2026-12-08 15:27:17,874 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:17,952 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:19,031 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Securing GET /api/v1/owner/business
+2026-12-08 15:27:19,032 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:19,184 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:19,187 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Secured GET /api/v1/owner/business
+2026-12-08 15:27:19,204 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-1] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:27:19,254 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-1] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:27:19,735 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Securing GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:27:19,734 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:20,116 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:20,256 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Secured GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:27:20,338 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:20,391 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:20,401 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-9] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:27:20,411 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-7] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:27:23,500 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:23,622 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:25,772 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:25,852 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:25,854 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-10] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:27:28,531 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:28,587 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Securing GET /api/v1/owner/business
+2026-12-08 15:27:29,107 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Secured GET /api/v1/owner/business
+2026-12-08 15:27:29,115 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:29,128 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-2] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:27:29,284 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:29,367 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-2] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:27:29,606 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:27:30,183 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:30,191 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Securing GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:27:30,264 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Secured GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:27:30,268 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-1] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:30,270 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-1] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:27:31,203 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:31,269 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-6] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:27:31,270 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-6] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:50:30,757 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Securing GET /api/v1/owner/business
+2026-12-08 15:50:30,757 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:50:30,873 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-4] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 15:50:30,875 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Secured GET /api/v1/owner/business
+2026-12-08 15:50:31,127 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-2] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:50:31,170 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-2] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 15:50:31,653 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Securing GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:50:31,658 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:50:31,725 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-5] Secured GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 15:50:31,753 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-3] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 15:50:31,755 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-3] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 15:53:51,995 INFO o.s.w.s.c.WebSocketMessageBrokerStats [MessageBroker-1] WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 2 total, 0 closed abnormally (0 connect failure, 0 send limit, 1 transport error)], stompSubProtocol[processed CONNECT(1)-CONNECTED(1)-DISCONNECT(1)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 15], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 4], sockJsScheduler[pool size = 18, active threads = 1, queued tasks = 4, completed tasks = 337]
+2026-12-08 16:23:52,010 INFO o.s.w.s.c.WebSocketMessageBrokerStats [MessageBroker-11] WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 2 total, 0 closed abnormally (0 connect failure, 0 send limit, 1 transport error)], stompSubProtocol[processed CONNECT(1)-CONNECTED(1)-DISCONNECT(1)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 15], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 4], sockJsScheduler[pool size = 18, active threads = 1, queued tasks = 4, completed tasks = 698]
+2026-12-08 16:27:29,240 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Securing GET /api/v1/owner/profile/6a79a629e9006846ecca5517
+2026-12-08 16:27:29,240 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Securing GET /api/v1/owner/business
+2026-12-08 16:27:29,356 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-10] Secured GET /api/v1/owner/business
+2026-12-08 16:27:29,356 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-9] Secured GET /api/v1/owner/profile/6a79a629e9006846ecca5517
+2026-12-08 16:27:29,360 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-10] Authorizing method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 16:27:29,363 DEBUG o.s.s.a.m.AuthorizationManagerBeforeMethodInterceptor [http-nio-8080-exec-10] Authorized method invocation ReflectiveMethodInvocation: public org.springframework.http.ResponseEntity com.smartqueue.controller.BusinessController.getMyBusiness(org.springframework.security.core.userdetails.UserDetails); target is of class [com.smartqueue.controller.BusinessController]
+2026-12-08 16:27:29,573 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Securing GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 16:27:29,573 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Securing GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 16:27:29,635 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-8] Secured GET /api/v1/owner/dashboard/6a79a629e9006846ecca5518/stats
+2026-12-08 16:27:29,636 INFO c.s.s.OwnerDashboardService [http-nio-8080-exec-8] Fetching dashboard stats for businessId: 6a79a629e9006846ecca5518
+2026-12-08 16:27:29,646 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-7] Secured GET /api/v1/owner/queues/business/6a79a629e9006846ecca5518
+2026-12-08 16:27:29,945 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Securing GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 16:27:30,009 DEBUG o.s.s.w.FilterChainProxy [http-nio-8080-exec-2] Secured GET /api/v1/owner/queues/bf88e8ee-2468-4935-840e-c9b3deab6367/active
+2026-12-08 16:53:52,029 INFO o.s.w.s.c.WebSocketMessageBrokerStats [MessageBroker-14] WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 2 total, 0 closed abnormally (0 connect failure, 0 send limit, 1 transport error)], stompSubProtocol[processed CONNECT(1)-CONNECTED(1)-DISCONNECT(1)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 15], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 4], sockJsScheduler[pool size = 18, active threads = 1, queued tasks = 4, completed tasks = 1059]
+2026-12-08 23:21:05,944 INFO o.h.v.i.u.Version [background-preinit] HV000001: Hibernate Validator 8.0.1.Final
+2026-12-08 23:21:06,005 INFO o.s.b.StartupInfoLogger [main] Starting BackendApplication using Java 23.0.1 with PID 39784 (D:\Work Space\pdd\Smartqueue\backend\target\classes started by ramul in D:\Work Space\pdd\Smartqueue\backend)
+2026-12-08 23:21:06,006 DEBUG o.s.b.StartupInfoLogger [main] Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-12-08 23:21:06,007 INFO o.s.b.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2026-12-08 23:21:07,343 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2026-12-08 23:21:07,597 INFO o.s.d.r.c.RepositoryConfigurationDelegate [main] Finished Spring Data repository scanning in 245 ms. Found 13 MongoDB repository interfaces.
+2026-12-08 23:21:08,456 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat initialized with port 8080 (http)
+2026-12-08 23:21:08,474 INFO o.a.j.l.DirectJDKLog [main] Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-08 23:21:08,479 INFO o.a.j.l.DirectJDKLog [main] Starting service [Tomcat]
+2026-12-08 23:21:08,480 INFO o.a.j.l.DirectJDKLog [main] Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-12-08 23:21:08,671 INFO o.a.j.l.DirectJDKLog [main] Initializing Spring embedded WebApplicationContext
+2026-12-08 23:21:08,672 INFO o.s.b.w.s.c.ServletWebServerApplicationContext [main] Root WebApplicationContext: initialization completed in 2602 ms
+2026-12-08 23:21:09,104 INFO c.m.i.d.l.SLF4JLogger [main] MongoClient with metadata {"application": {"name": "SmartQueue"}, "driver": {"name": "mongo-java-driver|sync|spring-boot", "version": "4.11.2"}, "os": {"type": "Windows", "name": "Windows 11", "architecture": "amd64", "version": "10.0"}, "platform": "Java/Oracle Corporation/23.0.1+11-39"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=majority, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=MongoCredential{mechanism=null, userName='maheshrt0516_db_user', source='admin', password=<hidden>, mechanismProperties=<hidden>}, transportSettings=null, streamFactoryFactory=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@6812c8cc, com.mongodb.Jep395RecordCodecProvider@3457cc8d, com.mongodb.KotlinCodecProvider@7a66c35a]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[127.0.0.1:27017], srvHost=smartqueue.lqvzddy.mongodb.net, srvServiceName=mongodb, mode=MULTIPLE, requiredClusterType=REPLICA_SET, requiredReplicaSetName='atlas-4iajcn-shard-0', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=true, invalidHostNameAllowed=false, context=null}, applicationName='SmartQueue', compressorList=[], uuidRepresentation=JAVA_LEGACY, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null}
+2026-12-08 23:21:09,210 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b18438d668ccf5392b74448', description='SmartQueue'}-srv-smartqueue.lqvzddy.mongodb.net] Adding discovered server ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017 to client view of cluster
+2026-12-08 23:21:09,285 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b18438d668ccf5392b74448', description='SmartQueue'}-srv-smartqueue.lqvzddy.mongodb.net] Adding discovered server ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017 to client view of cluster
+2026-12-08 23:21:09,293 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b18438d668ccf5392b74448', description='SmartQueue'}-srv-smartqueue.lqvzddy.mongodb.net] Adding discovered server ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017 to client view of cluster
+2026-12-08 23:21:09,704 INFO c.m.i.d.l.SLF4JLogger [main] No server chosen by WritableServerSelector from cluster description ClusterDescription{type=REPLICA_SET, connectionMode=MULTIPLE, serverDescriptions=[ServerDescription{address=ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017, type=UNKNOWN, state=CONNECTING}, ServerDescription{address=ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, type=UNKNOWN, state=CONNECTING}, ServerDescription{address=ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, type=UNKNOWN, state=CONNECTING}]}. Waiting for 30000 ms before timing out
+2026-12-08 23:21:10,197 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b18438d668ccf5392b74448', description='SmartQueue'}-ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017] Monitor thread successfully connected to server with description ServerDescription{address=ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, type=REPLICA_SET_SECONDARY, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=434169500, setName='atlas-4iajcn-shard-0', canonicalAddress=ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, hosts=[ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017], passives=[], arbiters=[], primary='ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017', tagSet=TagSet{[Tag{name='availabilityZone', value='aps1-az1'}, Tag{name='cacheState', value='READY'}, Tag{name='diskState', value='READY'}, Tag{name='nodeType', value='ELECTABLE'}, Tag{name='provider', value='AWS'}, Tag{name='region', value='AP_SOUTH_1'}, Tag{name='workloadType', value='OPERATIONAL'}]}, electionId=null, setVersion=149, topologyVersion=TopologyVersion{processId=6b16f418cd553479b44c0ad8, counter=4}, lastWriteDate=Tue Dec 08 23:21:10 IST 2026, lastUpdateTimeNanos=136983735442300}
+2026-12-08 23:21:10,197 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b18438d668ccf5392b74448', description='SmartQueue'}-ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017] Monitor thread successfully connected to server with description ServerDescription{address=ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, type=REPLICA_SET_PRIMARY, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=438711300, setName='atlas-4iajcn-shard-0', canonicalAddress=ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, hosts=[ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017], passives=[], arbiters=[], primary='ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017', tagSet=TagSet{[Tag{name='availabilityZone', value='aps1-az3'}, Tag{name='cacheState', value='READY'}, Tag{name='diskState', value='READY'}, Tag{name='nodeType', value='ELECTABLE'}, Tag{name='provider', value='AWS'}, Tag{name='region', value='AP_SOUTH_1'}, Tag{name='workloadType', value='OPERATIONAL'}]}, electionId=7fffffff00000000000000b4, setVersion=149, topologyVersion=TopologyVersion{processId=6b16f46c6557da2e2f95ac69, counter=6}, lastWriteDate=Tue Dec 08 23:21:10 IST 2026, lastUpdateTimeNanos=136983735526600}
+2026-12-08 23:21:10,197 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b18438d668ccf5392b74448', description='SmartQueue'}-ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017] Monitor thread successfully connected to server with description ServerDescription{address=ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017, type=REPLICA_SET_SECONDARY, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=438735500, setName='atlas-4iajcn-shard-0', canonicalAddress=ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017, hosts=[ac-m9kq7jx-shard-00-00.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017, ac-m9kq7jx-shard-00-02.lqvzddy.mongodb.net:27017], passives=[], arbiters=[], primary='ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017', tagSet=TagSet{[Tag{name='availabilityZone', value='aps1-az2'}, Tag{name='cacheState', value='READY'}, Tag{name='diskState', value='READY'}, Tag{name='nodeType', value='ELECTABLE'}, Tag{name='provider', value='AWS'}, Tag{name='region', value='AP_SOUTH_1'}, Tag{name='workloadType', value='OPERATIONAL'}]}, electionId=null, setVersion=149, topologyVersion=TopologyVersion{processId=6b16f4c00c5bb8194aad2ee7, counter=3}, lastWriteDate=Tue Dec 08 23:21:10 IST 2026, lastUpdateTimeNanos=136983735555400}
+2026-12-08 23:21:10,205 INFO c.m.i.d.l.SLF4JLogger [cluster-ClusterId{value='6b18438d668ccf5392b74448', description='SmartQueue'}-ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017] Discovered replica set primary ac-m9kq7jx-shard-00-01.lqvzddy.mongodb.net:27017 with max election id 7fffffff00000000000000b4 and max set version 149
+2026-12-08 23:21:11,172 DEBUG o.s.w.f.GenericFilterBean [main] Filter 'jwtAuthFilter' configured for use
+2026-12-08 23:21:11,272 INFO c.s.c.MailConfig [main] JavaMailSender configured using keys from api_keys/keys.txt
+2026-12-08 23:21:12,036 INFO o.s.s.w.DefaultSecurityFilterChain [main] Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@77fceac6, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@563c3aca, org.springframework.security.web.context.SecurityContextHolderFilter@5e62ca19, org.springframework.security.web.header.HeaderWriterFilter@3c65f00e, org.springframework.web.filter.CorsFilter@53e166ad, org.springframework.security.web.authentication.logout.LogoutFilter@756200d1, com.smartqueue.security.JwtAuthFilter@c6a692e, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@7dd7ec56, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@6528d339, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@30c03473, org.springframework.security.web.session.SessionManagementFilter@1b3bb287, org.springframework.security.web.access.ExceptionTranslationFilter@493968a9, org.springframework.security.web.access.intercept.AuthorizationFilter@5b1f5fcc]
+2026-12-08 23:21:12,306 INFO o.a.j.l.DirectJDKLog [main] Starting ProtocolHandler ["http-nio-8080"]
+2026-12-08 23:21:12,317 INFO o.s.b.w.e.t.TomcatWebServer [main] Tomcat started on port 8080 (http) with context path ''
+2026-12-08 23:21:12,320 INFO o.s.c.l.CompositeLog [main] Starting...
+2026-12-08 23:21:12,321 INFO o.s.c.l.CompositeLog [main] BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@629600d7]]
+2026-12-08 23:21:12,321 INFO o.s.c.l.CompositeLog [main] Started.
+2026-12-08 23:21:12,329 INFO o.s.b.StartupInfoLogger [main] Started BackendApplication in 7.146 seconds (process running for 7.608)
+2026-12-08 23:21:12,332 INFO c.s.j.DashboardScheduledTasks [MessageBroker-1] Running scheduled cleanup for Queue History...
+2026-12-08 23:21:12,803 INFO c.s.j.DashboardScheduledTasks [MessageBroker-1] Queue History cleanup completed.
+2026-12-08 23:22:12,313 INFO o.s.w.s.c.WebSocketMessageBrokerStats [MessageBroker-2] WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 5, active threads = 1, queued tasks = 3, completed tasks = 1]
+2026-12-08 23:52:12,328 INFO o.s.w.s.c.WebSocketMessageBrokerStats [MessageBroker-2] WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 6, active threads = 1, queued tasks = 3, completed tasks = 2]

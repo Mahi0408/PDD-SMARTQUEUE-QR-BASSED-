@@ -1,0 +1,17 @@
+{
+  "name": "smartqueue-selenium-web-tests",
+  "version": "1.0.0",
+  "description": "End-to-End Selenium WebDriver test suite for SmartQueue Web Application with Excel Analysis Reporting",
+  "main": "run-e2e.js",
+  "scripts": {
+    "test": "node run-e2e.js",
+    "test:headless": "node run-e2e.js --headless",
+    "test:local": "node run-e2e.js --local --headless",
+    "report:only": "node run-e2e.js --local --headless"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "exceljs": "^4.4.0",
+    "selenium-webdriver": "^4.27.0"
+  }
+}

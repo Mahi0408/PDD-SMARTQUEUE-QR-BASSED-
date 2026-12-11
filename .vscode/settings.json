@@ -1,0 +1,11 @@
+{
+    "cmake.sourceDirectory": "D:/Work Space/pdd/Smartqueue/smart_queue/linux",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.import.exclusions": [
+        "**/node_modules/**",
+        "**/smart_queue/**",
+        "**/smartqueue-mobile/**",
+        "**/frontend/**"
+    ]
+}

@@ -1,0 +1,6 @@
+# SmartQueue API Keys and Credentials
+
+# 1. Email SMTP Credentials (used for sending OTPs)
+# Replace these with your actual Gmail address and App Password
+MAIL_USERNAME=maheshrt0516@gmail.com
+MAIL_PASSWORD=dxbjwpuxmdkvpbxh

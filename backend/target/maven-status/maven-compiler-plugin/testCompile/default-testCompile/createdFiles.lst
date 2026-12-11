@@ -1,0 +1,11 @@
+com\smartqueue\service\AdditionalServiceUnitTest.class
+com\smartqueue\service\BackendGranularUnitTest.class
+com\smartqueue\controller\ControllerValidationAndSecurityMvcTest.class
+com\smartqueue\backend\BackendApplicationTests.class
+com\smartqueue\controller\AdditionalValidationAndFunctionalTest.class
+com\smartqueue\service\BusinessServiceTest.class
+com\smartqueue\service\QueueAndTokenServiceTest.class
+com\smartqueue\service\RecoveryQRAndServicesTest.class
+com\smartqueue\service\AuthServiceTest.class
+com\smartqueue\security\JwtAndSecurityUnitTest.class
+com\smartqueue\service\GeocodingServiceTest.class

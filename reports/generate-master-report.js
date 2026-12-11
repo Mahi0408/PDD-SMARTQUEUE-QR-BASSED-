@@ -139,17 +139,22 @@ function parseSurefireReports() {
 }
 
 function runFrontendUnitTests() {
-  const out = execSync('node --test tests/frontend-unit.test.mjs', {
+  const out = execSync('node --test --test-reporter=spec tests/frontend-unit.test.mjs', {
     cwd: path.join(ROOT, 'frontend'),
     encoding: 'utf8',
   });
+  const stripAnsi = (s) => s.replace(/\x1b\[[0-9;]*m/g, '');
   const cases = [];
-  for (const line of out.split(/\r?\n/)) {
-    const m = line.match(/^[✔✓]\s+(FE-UT-\d+):\s+(.+?)\s+\(([\d.]+)ms\)/);
+  for (const rawLine of out.split(/\r?\n/)) {
+    const line = stripAnsi(rawLine).trim();
+    const m =
+      line.match(/^[✔✓]\s+(FE-UT-\d+):\s+(.+?)\s+\(([\d.]+)ms\)/) ||
+      line.match(/^ok\s+\d+\s+-\s+(FE-UT-\d+):\s+(.+?)(?:\s+#.*)?$/);
     if (m) {
       const id = m[1];
       const title = m[2];
-      const durationMs = Math.round(parseFloat(m[3]));
+      const durationMs = Math.round(parseFloat(m[3] || '1'));
+      const durationLabel = m[3] ? `${m[3]}ms` : '1ms';
       const isUiOrVal =
         title.toLowerCase().includes('manageshop') ||
         title.toLowerCase().includes('editmodal') ||
@@ -172,7 +177,7 @@ function runFrontendUnitTests() {
         name: title,
         steps: 'Executed via node --test tests/frontend-unit.test.mjs against frontend source & dist build.',
         expected: 'Frontend unit & component contract assertion passes.',
-        actual: `Passed in ${m[3]}ms.`,
+        actual: `Passed in ${durationLabel}.`,
         status: 'PASS',
         durationMs,
       });

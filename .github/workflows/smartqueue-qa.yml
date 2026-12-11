@@ -1,0 +1,89 @@
+name: SmartQueue QA & Load Test Suite
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  qa-suite:
+    name: Full QA, E2E & Baseline Load Suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: 'maven'
+          cache-dependency-path: backend/pom.xml
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Verify Chrome for Headless Selenium
+        run: google-chrome --version
+
+      - name: Backend — Run JUnit 5 & MockMvc Tests (146 Cases)
+        working-directory: backend
+        run: mvn -B test
+
+      - name: Frontend — Install, Lint, Build & Run Unit Tests (35 Cases)
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run lint
+          npm run build
+          node --test tests/frontend-unit.test.mjs
+
+      - name: Web E2E — Install & Run Headless Selenium Chrome Suite (65 Cases)
+        working-directory: selenium-web-tests
+        run: |
+          npm ci
+          node run-e2e.js --local --headless
+
+      - name: Mobile — TypeScript Check & Appium/API E2E Suite (65 Cases)
+        run: |
+          cd smartqueue-mobile
+          npm ci
+          npx tsc --noEmit
+          cd ../appium-mobile-tests
+          npm ci
+          node run-mobile-e2e.js --verify
+
+      - name: Load Test — Run 300-VU 60s Baseline Suite (15 Checks)
+        working-directory: load-tests
+        run: |
+          npm ci
+          node run-load-test.js --local --vus=300 --duration=60
+
+      - name: Generate Master QA Excel Report
+        run: node reports/generate-master-report.js
+
+      - name: Publish GitHub Actions Test Summary Report
+        if: always()
+        run: node reports/write-github-summary.js
+
+      - name: Upload QA Reports & Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smartqueue-qa-reports
+          path: |
+            reports/SmartQueue_Master_QA_Report.xlsx
+            reports/SmartQueue_Web_E2E_Analysis_Report.xlsx
+            reports/SmartQueue_Mobile_Appium_Report.xlsx
+            reports/SmartQueue_Baseline_Load_Report.xlsx
+            reports/SmartQueue_Baseline_Load_Report.md
+            reports/QA_TEST_SUITE_AND_DEPLOYMENT_STATUS.md
+            reports/load-test-summary.json
+          retention-days: 30

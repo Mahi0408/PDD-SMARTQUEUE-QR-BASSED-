@@ -15,10 +15,10 @@ jobs:
 
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up JDK 21 (Temurin)
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           java-version: '21'
           distribution: 'temurin'
@@ -26,7 +26,7 @@ jobs:
           cache-dependency-path: backend/pom.xml
 
       - name: Set up Node.js 24
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
 
@@ -73,17 +73,39 @@ jobs:
         if: always()
         run: node reports/write-github-summary.js
 
-      - name: Upload QA Reports & Artifacts
+      - name: Upload Report 1 — Master Consolidated QA Report
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
-          name: smartqueue-qa-reports
+          name: 1-SmartQueue-Master-QA-Report
           path: |
             reports/SmartQueue_Master_QA_Report.xlsx
-            reports/SmartQueue_Web_E2E_Analysis_Report.xlsx
-            reports/SmartQueue_Mobile_Appium_Report.xlsx
+            reports/QA_TEST_SUITE_AND_DEPLOYMENT_STATUS.md
+          retention-days: 30
+
+      - name: Upload Report 2 — Web Selenium E2E Analysis Report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: 2-SmartQueue-Web-E2E-Report
+          path: reports/SmartQueue_Web_E2E_Analysis_Report.xlsx
+          retention-days: 30
+
+      - name: Upload Report 3 — Mobile Appium E2E Report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: 3-SmartQueue-Mobile-Appium-Report
+          path: reports/SmartQueue_Mobile_Appium_Report.xlsx
+          retention-days: 30
+
+      - name: Upload Report 4 — Baseline Load Test Report
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: 4-SmartQueue-Baseline-Load-Report
+          path: |
             reports/SmartQueue_Baseline_Load_Report.xlsx
             reports/SmartQueue_Baseline_Load_Report.md
-            reports/QA_TEST_SUITE_AND_DEPLOYMENT_STATUS.md
             reports/load-test-summary.json
           retention-days: 30

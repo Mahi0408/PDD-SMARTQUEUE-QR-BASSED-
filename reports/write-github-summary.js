@@ -102,14 +102,32 @@ async function main() {
     'Load Test (300 VUs / 60s)',
   ]);
 
+  const webCases = allCases.filter((c) => c['Suite / Platform'] === 'Web E2E (Selenium Chrome)');
+  const mobCases = allCases.filter((c) => c['Suite / Platform'] === 'Mobile E2E & Appium (Node.js)');
+  const feCases = allCases.filter((c) => c['Suite / Platform'] === 'Frontend Unit (Node Test)');
+  const beCases = allCases.filter((c) => c['Suite / Platform'] === 'Backend (JUnit 5 + MockMvc)');
+  const ldCases = allCases.filter((c) => c['Suite / Platform'] === 'Load Test (300 VUs / 60s)');
+
+  const countPass = (arr) => arr.filter((c) => String(c['Status']).toUpperCase() === 'PASS').length;
+
   const ls = loadData.summary;
   const lm = loadData.meta;
   const successRatePct = ((1 - Number(ls.errorRate || 0)) * 100).toFixed(2);
   const errorRatePct = (Number(ls.errorRate || 0) * 100).toFixed(2);
 
   const md = [];
-  md.push(`## SmartQueue — Automated QA & Load Test Report`);
+  md.push(`## SmartQueue — Automated QA & 4 Separate Deliverable Reports`);
   md.push(``);
+  md.push(`### 4 Separate Reports Generated (Downloadable Individually Below in Artifacts)`);
+  md.push(``);
+  md.push(`| # | Report Name | Artifact / File | Total | Passed | Failed | Pass Rate |`);
+  md.push(`| :---: | :--- | :--- | :---: | :---: | :---: | :---: |`);
+  md.push(`| **1** | **Master Consolidated QA Report** | \`1-SmartQueue-Master-QA-Report\` (\`SmartQueue_Master_QA_Report.xlsx\`) | ${total} | ${totalPassed} | ${totalFailed} | ${totalFailed === 0 ? `✅ ${passPct}%` : `❌ FAIL`} |`);
+  md.push(`| **2** | **Web Selenium E2E Analysis Report** | \`2-SmartQueue-Web-E2E-Report\` (\`SmartQueue_Web_E2E_Analysis_Report.xlsx\`) | ${webCases.length} | ${countPass(webCases)} | ${webCases.length - countPass(webCases)} | ${webCases.length === countPass(webCases) ? '✅ 100%' : '❌ FAIL'} |`);
+  md.push(`| **3** | **Mobile Appium & API E2E Report** | \`3-SmartQueue-Mobile-Appium-Report\` (\`SmartQueue_Mobile_Appium_Report.xlsx\`) | ${mobCases.length} | ${countPass(mobCases)} | ${mobCases.length - countPass(mobCases)} | ${mobCases.length === countPass(mobCases) ? '✅ 100%' : '❌ FAIL'} |`);
+  md.push(`| **4** | **Baseline Load Test Report (${lm.vus} VUs · ${Math.round(lm.durationSec)}s)** | \`4-SmartQueue-Baseline-Load-Report\` (\`SmartQueue_Baseline_Load_Report.xlsx\`) | ${ldCases.length} | ${countPass(ldCases)} | ${ldCases.length - countPass(ldCases)} | ${ldCases.length === countPass(ldCases) ? '✅ 100%' : '❌ FAIL'} |`);
+  md.push(``);
+
   md.push(`### Category Breakdown`);
   md.push(``);
   md.push(`| Test Category | Total | Passed | Failed | Status |`);
@@ -145,17 +163,11 @@ async function main() {
   md.push(`| Success / Error Rate | ${successRatePct}% (${fmtNum(ls.errorCount)} errors, ${errorRatePct}%) |`);
   md.push(``);
 
-  const webCases = allCases.filter((c) => c['Suite / Platform'] === 'Web E2E (Selenium Chrome)');
-  const mobCases = allCases.filter((c) => c['Suite / Platform'] === 'Mobile E2E & Appium (Node.js)');
-  const feCases = allCases.filter((c) => c['Suite / Platform'] === 'Frontend Unit (Node Test)');
-  const beCases = allCases.filter((c) => c['Suite / Platform'] === 'Backend (JUnit 5 + MockMvc)');
-  const ldCases = allCases.filter((c) => c['Suite / Platform'] === 'Load Test (300 VUs / 60s)');
-
-  md.push(renderDetailsBlock('Selenium Headless Chrome Web E2E & UI/UX Cases', webCases));
-  md.push(renderDetailsBlock('Mobile Appium & API E2E Cases', mobCases));
-  md.push(renderDetailsBlock('Frontend Unit & Component Contracts', feCases));
-  md.push(renderDetailsBlock('Core Automated Backend Unit, Validation & Functional Cases', beCases));
-  md.push(renderDetailsBlock(`Baseline Load & Endpoint SLA Checks (${lm.vus} VUs · ${Math.round(lm.durationSec)}s)`, ldCases));
+  md.push(renderDetailsBlock('Report 1A — Core Backend JUnit 5 & MockMvc Cases', beCases));
+  md.push(renderDetailsBlock('Report 1B — Frontend Unit & Component Contracts', feCases));
+  md.push(renderDetailsBlock('Report 2 — Selenium Headless Chrome Web E2E & UI/UX Cases', webCases));
+  md.push(renderDetailsBlock('Report 3 — Mobile Appium & API E2E Cases', mobCases));
+  md.push(renderDetailsBlock(`Report 4 — Baseline Load & Endpoint SLA Checks (${lm.vus} VUs · ${Math.round(lm.durationSec)}s)`, ldCases));
 
   md.push(`_Job summary generated at run-time_`);
 

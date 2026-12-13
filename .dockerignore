@@ -1,0 +1,14 @@
+**/node_modules
+backend/target
+backend/logs
+backend/uploads
+.git
+smartqueue-mobile
+selenium-web-tests
+appium-mobile-tests
+load-tests
+reports
+smart_queue
+api_keys
+*.xlsx
+*.pdf

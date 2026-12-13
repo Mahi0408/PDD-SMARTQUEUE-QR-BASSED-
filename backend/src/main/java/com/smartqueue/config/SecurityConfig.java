@@ -37,6 +37,22 @@ public class SecurityConfig {
                 .authorizeHttpRequests(req ->
                         req.requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
                            .requestMatchers(HttpMethod.GET, "/uploads/**").permitAll()
+                           .requestMatchers(HttpMethod.GET,
+                               "/",
+                               "/index.html",
+                               "/assets/**",
+                               "/favicon.ico",
+                               "/vite.svg",
+                               "/*.png",
+                               "/*.svg",
+                               "/*.ico",
+                               "/login/**",
+                               "/register/**",
+                               "/customer/**",
+                               "/owner/**",
+                               "/q/**",
+                               "/join-queue"
+                           ).permitAll()
                            .requestMatchers(
                                "/api/v1/auth/**",
                                "/api/shop-owners/send-otp",
